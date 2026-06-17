@@ -1,0 +1,14 @@
+# Ignore virtual environment in subfolder
+bq-releases-notes/venv/
+
+# Ignore compiled files
+**/__pycache__/
+**/*.py[cod]
+
+# IDE files
+.idea/
+.vscode/
+
+# Local OS files
+.DS_Store
+Thumbs.db
